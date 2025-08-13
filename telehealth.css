@@ -1,0 +1,69 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+:root{
+  --primary-blue:#41c4e0;
+  --primary-green:rgba(65, 224, 136, 1);
+  --primary-font-color: #000;
+  --secondary-font-color: #555;
+  --light-green:#a0f0c4;
+  --lighter-green: rgba(237, 253, 252, 1);
+  --light-blue: #7ad6e9;
+  --lighter-blue: #c6edf6;
+
+}
+.head-section{
+  padding: 10px 20px;
+  width: 100%;
+}
+.telehealth{
+  display: flex;
+  padding: 10px 40px;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.telehealth p{
+ width: 40%;
+
+}
+.telehealth p a{
+ font-size: 20px;
+ text-decoration: none;
+ color: black;
+}
+.telehealth p a:hover{
+  color: #555;
+}
+.telehealth h2{
+  color: var(--primary-green);
+  text-align: center;
+  font-size: 30px;
+}
+.see-doctor{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  /* align-items: center; */
+  justify-content: center;
+  padding-left: 5%;
+  margin-bottom: 20px;
+}
+.see-doctor p{
+  line-height: 20px;
+}
+.default-btn{
+  max-width: max-content;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px ;
+  background-color: var(--primary-green);
+  color: white;
+  cursor: pointer;
+}
+.how-it-works{
+  display: flex;
+  flex-direction: column;
+}
